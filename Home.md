@@ -7,6 +7,14 @@ Tech Used
 - Sqlite3 (temp)
 - gunicorn
 
+## Services
+This application comprises of various participating services which plays crucial role to maintain the proper flow and communication.
+You can check all the [services](https://github.com/pratikGhodke1/self-tracker/wiki/Services) out.
+
+Currently functional services
+1. Status Monitoring
+2. User Management
+
 ## Schema
 There are schemas defined for different entities involved in this application which does correlate with others. These schemas will keep changing as the application is being developed.
 
