@@ -8,5 +8,11 @@ Tech Used
 - gunicorn
 
 ## Schema
+There are schemas defined for different entities involved in this application which does correlate with others. These schemas will keep changing as the application is being developed.
+
+Take a look at database schemas [here](https://github.com/pratikGhodke1/self-tracker/wiki/Schemas).
+
 
 ## Endpoints
+There are different services which have their own set of endpoints such for rest of the world to communicate.
+Checkout those [here](https://github.com/pratikGhodke1/self-tracker/wiki/Endpoints).
