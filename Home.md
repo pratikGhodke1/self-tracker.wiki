@@ -7,6 +7,34 @@ Tech Used
 - Sqlite3 (temp)
 - gunicorn
 
+# Project Structure
+```
+.
+├── api
+│   ├── config
+│   │   └── __init__.py
+│   ├── constants
+│   │   └── __init__.py
+│   ├── __init__.py
+│   ├── model
+│   │   └── __init__.py
+│   ├── routes
+│   │   ├── __init__.py
+│   │   ├── routes_utils.py
+│   │   └── status.py
+│   ├── schema
+│   ├── service
+│   └── util
+│       ├── __init__.py
+│       └── utils.py
+├── app.py
+├── poetry.lock
+├── pyproject.toml
+├── README.md
+└── tests
+    ├── __init__.py
+    └── test_api_version.py
+```
 # Installation & Setup
 This application uses poetry to manage all the dependencies, virtual environment and running application.
 
